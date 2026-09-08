@@ -49,10 +49,16 @@
     border: 1px solid var(--rule); border-radius: 12px;
   }
   .contact p:last-child { margin-bottom: 0; }
+  .mark {
+    border-radius: 50%; object-fit: cover; flex: none;
+    background: var(--rule);
+  }
   footer {
     margin-top: 4em; padding-top: 1.5em; border-top: 1px solid var(--rule);
     color: var(--quiet); font-size: .9rem;
+    display: flex; align-items: center; gap: .7rem;
   }
+  footer .mark { width: 30px; height: 30px; }
 </style>
 </head>
 <body>
@@ -125,7 +131,8 @@
   turn iCloud on.</p>
 
   <footer>
-    GreatCards is made by The Great White Oak.
+    <img class="mark" src="/assets/oak.jpg" alt="" width="30" height="30">
+    <span>GreatCards is made by The Great White Oak.</span>
   </footer>
 
 </main>

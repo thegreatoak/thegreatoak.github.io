@@ -31,8 +31,23 @@
     -webkit-text-size-adjust: 100%;
   }
   main { max-width: 34rem; margin: 0 auto; }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .3em; letter-spacing: -0.02em; }
-  .stand-first { font-size: 1.15rem; color: var(--quiet); margin: 0 0 3.5em; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .15em; letter-spacing: -0.02em; }
+  .stand-first { font-size: 1.15rem; color: var(--quiet); margin: 0; }
+  .brand {
+    display: flex; align-items: center; gap: 1.1rem;
+    margin: 0 0 3.5em;
+  }
+  .mark {
+    border-radius: 50%; object-fit: cover; flex: none;
+    background: var(--rule);
+  }
+  .brand .mark { width: 84px; height: 84px; }
+  /* Side by side needs room. Narrow, the mark sits above the name rather than
+     squeezing it into two words a line. */
+  @media (max-width: 26rem) {
+    .brand { flex-direction: column; align-items: flex-start; gap: .8rem; }
+    .brand .mark { width: 64px; height: 64px; }
+  }
   h2 { font-size: 1.25rem; margin: 0 0 .3em; letter-spacing: -0.01em; }
   p { margin: 0 0 1em; }
   a { color: var(--tint); }
@@ -47,8 +62,13 @@
 <body>
 <main>
 
-  <h1>The Great White Oak</h1>
-  <p class="stand-first">Small, careful apps for Mac, iPad and iPhone.</p>
+  <header class="brand">
+    <img class="mark" src="/assets/oak.jpg" alt="" width="84" height="84">
+    <div>
+      <h1>The Great White Oak</h1>
+      <p class="stand-first">Small, careful apps for Mac, iPad and iPhone.</p>
+    </div>
+  </header>
 
   <section class="app">
     <h2>GreatCards</h2>
