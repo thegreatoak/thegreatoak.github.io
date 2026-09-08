@@ -11,16 +11,18 @@ is a file, and editing the file changes the site as soon as it is pushed.
 |---|---|
 | `index.html` | https://thegreatwhiteoak.github.io |
 | `greatcards/privacy.html` | https://thegreatwhiteoak.github.io/greatcards/privacy.html |
+| `greatcards/support.html` | https://thegreatwhiteoak.github.io/greatcards/support.html |
 
 Apple requires a privacy policy at a public URL before a TestFlight build can go to external
-testers, and again at App Store submission — which is why this repository exists. A support
-page will be needed at submission too, and belongs in `greatcards/` beside the policy.
+testers, and a privacy policy and a support URL at App Store submission — which is why this
+repository exists. A second app gets its own folder beside `greatcards/`, so that one app's
+policy can never quietly become another's.
 
-## The privacy policy is a copy
+## Both GreatCards pages are copies
 
-It is written and kept in the GreatCards repository, at `docs/privacy.html`, next to the code
+They are written and kept in the GreatCards repository, under `docs/`, next to the code
 whose behaviour it describes — so that a change to what the app does and a change to what the
 policy claims can be made, and reviewed, together.
 
-**This is the published copy.** When the policy changes there, copy it here and push, and move
-the "Last updated" date. Nothing automatic keeps the two in step.
+**These are the published copies.** When a page changes there, copy it here and push, moving
+the "Last updated" date on the policy. Nothing automatic keeps the two in step.

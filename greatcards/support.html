@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreatCards — Support</title>
+<style>
+  :root {
+    --ink: #1c1c1e;
+    --quiet: #6b6b70;
+    --rule: #e3e3e6;
+    --ground: #ffffff;
+    --tint: #3a6ea5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ececee;
+      --quiet: #a0a0a6;
+      --rule: #34343a;
+      --ground: #17171a;
+      --tint: #7fa9d6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 96px;
+    background: var(--ground);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25em; letter-spacing: -0.02em; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5em 0 .6em; letter-spacing: -0.01em;
+    padding-top: 1.5em; border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  h3 { font-size: 1rem; margin: 1.8em 0 .3em; }
+  .stand-first { font-size: 1.15rem; color: var(--quiet); margin: 0 0 2.5em; }
+  p { margin: 0 0 1em; }
+  ul { margin: 0 0 1em; padding-left: 1.25em; }
+  li { margin-bottom: .5em; }
+  strong { font-weight: 600; }
+  a { color: var(--tint); }
+  .contact {
+    margin: 1.5em 0; padding: 1.25em 1.5em;
+    border: 1px solid var(--rule); border-radius: 12px;
+  }
+  .contact p:last-child { margin-bottom: 0; }
+  footer {
+    margin-top: 4em; padding-top: 1.5em; border-top: 1px solid var(--rule);
+    color: var(--quiet); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>GreatCards Support</h1>
+  <p class="stand-first">Most answers are already in the app, on the Help screen. What follows
+  is the handful people ask about most, and how to reach a person if none of it fits.</p>
+
+  <h2>The Help screen</h2>
+  <p>Open GreatCards and look for the <strong>question mark</strong> in the toolbar, next to
+  the settings gear — it is inside Settings as well. There are short articles on making a card,
+  what paper to buy, ordering a print, writing inside a folded card, sharing between your
+  devices, and the rest. They are written for the app you have in front of you, so they are a
+  better first stop than this page.</p>
+
+  <h2>Questions people ask</h2>
+
+  <h3>How do I get my card onto paper?</h3>
+  <p>Three buttons, doing three different jobs. <strong>Print</strong> makes a PDF for your own
+  printer. <strong>Share</strong> hands a file to anything else — Messages, Mail, or a print
+  shop's website. <strong>Upload</strong> saves a picture of the card into your photo library.
+  The Help screen has an article on each, including what paper to buy for printing at home and
+  what to send a print shop.</p>
+
+  <h3>My photograph looks soft on a large print</h3>
+  <p>A photograph has only so many pixels in it, and stretching them across a bigger card
+  spreads them thinner. The Help screen's article on this gives the sizes each kind of
+  photograph will hold up to. Usually the fix is a smaller card, or the same photograph filling
+  less of it.</p>
+
+  <h3>My cards aren't appearing on my other device</h3>
+  <p>Check that iCloud is switched on in Settings on both devices, that both are signed in to
+  the <strong>same</strong> iCloud account, and that both are on Wi-Fi if you have asked the
+  app to sync only on Wi-Fi. Sync is not instant — give it a minute, and reopening the app
+  prompts it to look again. Settings shows what it is doing and when it last succeeded.</p>
+
+  <h3>My folded card came out upside down</h3>
+  <p>That is normally one of two switches, and the Help screen's article on it explains which
+  is which — one for how your printer takes the second side, one for which way the card folds.</p>
+
+  <h3>Can I use a size the app doesn't list?</h3>
+  <p>Yes — under <strong>Layout → Shape → Custom size</strong>. Type the width and height in
+  inches or centimetres, and the card is made to whatever measurements the print shop asked
+  for.</p>
+
+  <h2>If something goes wrong</h2>
+  <p>Do write in. It is genuinely useful, and a bug nobody reports is a bug that stays. What
+  helps most:</p>
+  <ul>
+    <li>Which device — Mac, iPad or iPhone — and which version of the app, shown at the bottom
+    of Settings.</li>
+    <li>What you were doing when it happened.</li>
+    <li>What you expected instead.</li>
+    <li>A screenshot, if there was something to see.</li>
+  </ul>
+  <p>If you are testing GreatCards through TestFlight, the Feedback button in the TestFlight
+  app sends the same thing along with the details automatically.</p>
+
+  <h2>Getting in touch</h2>
+  <div class="contact">
+    <p><a href="mailto:support.thegreatwhiteoak@gmail.com">support.thegreatwhiteoak@gmail.com</a></p>
+    <p>A person reads these, not a queue, so a reply may take a few days. Suggestions are as
+    welcome as problems — a good deal of what is in the app arrived that way.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>GreatCards has no servers of its own and collects nothing. The
+  <a href="privacy.html">privacy policy</a> sets out what that means, and what happens when you
+  turn iCloud on.</p>
+
+  <footer>
+    GreatCards is made by The Great White Oak.
+  </footer>
+
+</main>
+</body>
+</html>
