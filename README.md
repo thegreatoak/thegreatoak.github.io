@@ -1,4 +1,4 @@
-# thegreatwhiteoak.github.io
+# thegreatoak.github.io
 
 The public site for The Great Oak, served by GitHub Pages from the `main` branch.
 
@@ -9,9 +9,9 @@ is a file, and editing the file changes the site as soon as it is pushed.
 
 | File | Address |
 |---|---|
-| `index.html` | https://thegreatwhiteoak.github.io |
-| `greatcards/privacy.html` | https://thegreatwhiteoak.github.io/greatcards/privacy.html |
-| `greatcards/support.html` | https://thegreatwhiteoak.github.io/greatcards/support.html |
+| `index.html` | https://thegreatoak.github.io |
+| `greatcards/privacy.html` | https://thegreatoak.github.io/greatcards/privacy.html |
+| `greatcards/support.html` | https://thegreatoak.github.io/greatcards/support.html |
 | `assets/oak.jpg` | the mark, shared by every page |
 
 Apple requires a privacy policy at a public URL before a TestFlight build can go to external
