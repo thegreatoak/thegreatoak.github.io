@@ -1,6 +1,6 @@
 # thegreatwhiteoak.github.io
 
-The public site for The Great White Oak, served by GitHub Pages from the `main` branch.
+The public site for The Great Oak, served by GitHub Pages from the `main` branch.
 
 Plain HTML with the styles inline. No build step, no dependencies, no framework: a page here
 is a file, and editing the file changes the site as soon as it is pushed.
@@ -30,10 +30,7 @@ the "Last updated" date on the policy. Nothing automatic keeps the two in step.
 
 ## The mark
 
-`assets/oak.jpg` is a **placeholder** — a photograph of a white oak of unknown origin, carrying
-no copyright metadata and no record of where it was downloaded from. It is fine while nobody is
-looking; it is not fine as the mark of a business. Replace it with something owned or licensed
-before the name is used in earnest.
+`assets/oak.jpg` is a photograph of an oak taken by the site's owner (cropped square, 512 px).
 
 Pages refer to it as `/assets/oak.jpg`, from the site root, so one file serves every page at
 any depth. The cost is that opening a page straight off disk shows no mark, because `/assets`
