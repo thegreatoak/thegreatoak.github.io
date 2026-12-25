@@ -10,6 +10,7 @@ is a file, and editing the file changes the site as soon as it is pushed.
 | File | Address |
 |---|---|
 | `index.html` | https://thegreatoak.github.io |
+| `greatcards/index.html` | https://thegreatoak.github.io/greatcards |
 | `greatcards/privacy.html` | https://thegreatoak.github.io/greatcards/privacy.html |
 | `greatcards/support.html` | https://thegreatoak.github.io/greatcards/support.html |
 | `assets/oak.jpg` | the mark, shared by every page |
@@ -19,7 +20,7 @@ testers, and a privacy policy and a support URL at App Store submission — whic
 repository exists. A second app gets its own folder beside `greatcards/`, so that one app's
 policy can never quietly become another's.
 
-## Both GreatCards pages are copies
+## GreatCards' privacy and support pages are copies
 
 They are written and kept in the GreatCards repository, under `docs/`, next to the code
 whose behaviour it describes — so that a change to what the app does and a change to what the

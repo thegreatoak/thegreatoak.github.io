@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreatCards</title>
+<style>
+  :root {
+    --ink: #1c1c1e;
+    --quiet: #6b6b70;
+    --rule: #e3e3e6;
+    --ground: #ffffff;
+    --tint: #3a6ea5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ececee;
+      --quiet: #a0a0a6;
+      --rule: #34343a;
+      --ground: #17171a;
+      --tint: #7fa9d6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 64px 24px 96px;
+    background: var(--ground);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 34rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .15em; letter-spacing: -0.02em; }
+  .stand-first { font-size: 1.15rem; color: var(--quiet); margin: 0; }
+  .brand {
+    display: flex; align-items: center; gap: 1.1rem;
+    margin: 0 0 3.5em;
+  }
+  .mark {
+    border-radius: 50%; object-fit: cover; flex: none;
+    background: var(--rule);
+  }
+  .brand .mark { width: 84px; height: 84px; }
+  /* Side by side needs room. Narrow, the mark sits above the name rather than
+     squeezing it into two words a line. */
+  @media (max-width: 26rem) {
+    .brand { flex-direction: column; align-items: flex-start; gap: .8rem; }
+    .brand .mark { width: 64px; height: 64px; }
+  }
+  h2 { font-size: 1.25rem; margin: 0 0 .3em; letter-spacing: -0.01em; }
+  p { margin: 0 0 1em; }
+  a { color: var(--tint); }
+  .app { padding-top: 2em; border-top: 1px solid var(--rule); }
+  .links { color: var(--quiet); font-size: .95rem; }
+  footer {
+    margin-top: 4em; padding-top: 1.5em; border-top: 1px solid var(--rule);
+    color: var(--quiet); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <header class="brand">
+    <img class="mark" src="/assets/oak.jpg" alt="" width="84" height="84">
+    <div>
+      <h1>GreatCards</h1>
+      <p class="stand-first">For Mac, iPad and iPhone.</p>
+    </div>
+  </header>
+
+  <section class="app">
+    <p>Make a greeting card from your own photographs — choose a design, drop the pictures
+    in, write what you want to say, then print it, share it, or send it to a print shop.
+    Your cards stay on your devices and in your own iCloud account.</p>
+    <p class="links">
+      <a href="https://apps.apple.com/app/id6807180048">App Store</a> &nbsp;·&nbsp;
+      <a href="https://www.youtube.com/watch?v=RAMjSuFYQFk">Watch the video</a> &nbsp;·&nbsp;
+      <a href="support.html">Support</a> &nbsp;·&nbsp;
+      <a href="privacy.html">Privacy policy</a>
+    </p>
+  </section>
+
+  <footer>
+    GreatCards is made by <a href="/">The Great Oak</a>.
+  </footer>
+
+</main>
+</body>
+</html>
