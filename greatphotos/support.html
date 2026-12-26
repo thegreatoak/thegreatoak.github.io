@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreatPhotos Support</title>
+<meta name="description" content="Help with GreatPhotos: common questions, and how to reach us.">
+<style>
+  :root {
+    --ink: #1c1c1e;
+    --quiet: #6b6b70;
+    --rule: #e3e3e6;
+    --ground: #ffffff;
+    --tint: #3a6ea5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ececee;
+      --quiet: #a0a0a6;
+      --rule: #34343a;
+      --ground: #17171a;
+      --tint: #7fa9d6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 96px;
+    background: var(--ground);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25em; letter-spacing: -0.02em; }
+  h2 {
+    font-size: 1.15rem; margin: 2.5em 0 .6em; letter-spacing: -0.01em;
+    padding-top: 1.5em; border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  h3 { font-size: 1rem; margin: 1.8em 0 .3em; }
+  .stand-first { font-size: 1.15rem; color: var(--quiet); margin: 0 0 2.5em; }
+  p { margin: 0 0 1em; }
+  ul { margin: 0 0 1em; padding-left: 1.25em; }
+  li { margin-bottom: .5em; }
+  strong { font-weight: 600; }
+  a { color: var(--tint); }
+  .contact {
+    margin: 1.5em 0; padding: 1.25em 1.5em;
+    border: 1px solid var(--rule); border-radius: 12px;
+  }
+  .contact p:last-child { margin-bottom: 0; }
+  .mark {
+    border-radius: 50%; object-fit: cover; flex: none;
+    background: var(--rule);
+  }
+  footer {
+    margin-top: 4em; padding-top: 1.5em; border-top: 1px solid var(--rule);
+    color: var(--quiet); font-size: .9rem;
+    display: flex; align-items: center; gap: .7rem;
+  }
+  footer .mark { width: 30px; height: 30px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>GreatPhotos Support</h1>
+  <p class="stand-first">Most answers are in the app, in its Guide. Here are the questions people ask most, and how to reach a person.</p>
+
+  <h2>Start here</h2>
+  <ul>
+    <li><strong>The Guide</strong> is in the app: the book in the toolbar, or the Help menu. It explains every control,
+    how to edit a whole trip, and how Auto decides.</li>
+    <li><strong>The videos</strong> show it step by step: <a href="https://www.youtube.com/playlist?list=PLdclc_cthNeY">GreatPhotos: Step by Step</a>.</li>
+  </ul>
+
+  <h2>Questions people ask</h2>
+
+  <h3>Are my original pictures changed?</h3>
+  <p>Never. An edit is a list of settings, kept beside your pictures. The edited picture is a separate file. <strong>Revert to Original</strong> takes the edit away again.</p>
+
+  <h3>Where are my edited pictures?</h3>
+  <p>In the folder <code>Media-Edits</code>, inside the folder you opened, as <code>name_edited.jpg</code> (or <code>.heic</code>). They are written when you go to another picture, or after half a minute. <strong>Write Pending Edits</strong>, under Files, writes them at once. To send or print pictures, use <strong>Export…</strong> (⇧⌘E).</p>
+
+  <h3>How do I back up my edits, or move to another Mac?</h3>
+  <p>Copy the whole folder of the trip, with <code>Media-Edits</code> and the hidden folder <code>.lapphotosync</code> in it. Edits, ratings and names travel along. (In the Finder, ⇧⌘. shows hidden folders.)</p>
+
+  <h3>Auto Edit left some pictures out</h3>
+  <p>In a run of more than ten pictures it skips the ones you marked as checked: press <strong>C</strong> to take the mark off. It also skips pictures edited in another app; <strong>Auto Edit, Including Edited Elsewhere</strong> takes those too.</p>
+
+  <h3>My camera's RAW files don't open</h3>
+  <p>GreatPhotos uses the RAW support of macOS. A very new camera, or a few unusual ones, may not be in it yet; a macOS update often adds them. Until then you can edit the JPEG: in the left panel, <strong>Auto Edit &gt; Start from</strong>.</p>
+
+  <h3>It is slow the first time</h3>
+  <p>A new folder is measured in the background, about half a second for each picture. Later visits are quick. Combining many large pictures needs much memory: choose a smaller <strong>Size</strong> in the sheet.</p>
+
+  <h3>The sky, a person or an animal is not found well</h3>
+  <p>Select the layer, then <strong>Correct</strong>. Click a place to add it or take it out, or use the <strong>Brush</strong>.</p>
+
+  <h3>It says the edits can't be read</h3>
+  <p>The file with your edits is damaged, for example by a disk that was pulled out. GreatPhotos offers the last copy it kept, and leaves the damaged file beside it. Accept the copy; if something is still missing, write to us before you edit further.</p>
+
+  <h3>How do I remove GreatPhotos?</h3>
+  <p>Drag the app to the Trash. Your pictures and edited files stay. To remove its data too, delete <code>Media-Edits</code> and <code>.lapphotosync</code> in each folder, but only if you no longer want the edited pictures, and don't use that folder in GreatShows.</p>
+
+  <h2>If something goes wrong</h2>
+  <p>Please write. What helps most:</p>
+  <ul>
+    <li>The version of the app: <strong>GreatPhotos menu &gt; About GreatPhotos</strong>.</li>
+    <li>Your Mac and its version of macOS: <strong>Apple menu &gt; About This Mac</strong>.</li>
+    <li>What you did, what happened, and what you expected.</li>
+    <li>A screenshot, if there is something to see.</li>
+  </ul>
+
+  <h2>Getting in touch</h2>
+  <div class="contact">
+    <p><a href="mailto:support.thegreatoak@gmail.com">support.thegreatoak@gmail.com</a></p>
+    <p>A person reads these, so a reply may take a few days. Suggestions are as welcome as problems.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>GreatPhotos has no servers of its own and collects nothing. The <a href="privacy.html">privacy policy</a> says
+  exactly when it uses the internet.</p>
+
+  <footer>
+    <img class="mark" src="/assets/oak.jpg" alt="" width="30" height="30">
+    <span>GreatPhotos is made by <a href="/">The Great Oak</a>.</span>
+  </footer>
+
+</main>
+</body>
+</html>

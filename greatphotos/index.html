@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GreatPhotos</title>
+<meta name="description" content="GreatPhotos is for people who love photography and don't do it for a living.">
+<style>
+  :root {
+    --ink: #1c1c1e;
+    --quiet: #6b6b70;
+    --rule: #e3e3e6;
+    --ground: #ffffff;
+    --tint: #3a6ea5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ececee;
+      --quiet: #a0a0a6;
+      --rule: #34343a;
+      --ground: #17171a;
+      --tint: #7fa9d6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 64px 24px 96px;
+    background: var(--ground);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 34rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .15em; letter-spacing: -0.02em; }
+  .stand-first { font-size: 1.15rem; color: var(--quiet); margin: 0; }
+  .brand {
+    display: flex; align-items: center; gap: 1.1rem;
+    margin: 0 0 3.5em;
+  }
+  .mark {
+    border-radius: 50%; object-fit: cover; flex: none;
+    background: var(--rule);
+  }
+  .brand .mark { width: 84px; height: 84px; }
+  /* Side by side needs room. Narrow, the mark sits above the name rather than
+     squeezing it into two words a line. */
+  @media (max-width: 26rem) {
+    .brand { flex-direction: column; align-items: flex-start; gap: .8rem; }
+    .brand .mark { width: 64px; height: 64px; }
+  }
+  h2 { font-size: 1.25rem; margin: 0 0 .3em; letter-spacing: -0.01em; }
+  p { margin: 0 0 1em; }
+  a { color: var(--tint); }
+  .app { padding-top: 2em; border-top: 1px solid var(--rule); }
+  .links { color: var(--quiet); font-size: .95rem; }
+  footer {
+    margin-top: 4em; padding-top: 1.5em; border-top: 1px solid var(--rule);
+    color: var(--quiet); font-size: .9rem;
+  }
+  .icon { width: 84px; height: 84px; flex: none; }
+  .shot { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0 0 2em; }
+  .wide { max-width: 46rem; }
+  ul { margin: 0 0 1em; padding-left: 1.25em; }
+  li { margin-bottom: .5em; }
+  section + section { margin-top: 2.5em; }
+</style>
+</head>
+<body>
+<main>
+
+<header class="brand">
+    <img class="icon" src="icon.png" alt="" width="84" height="84">
+    <div>
+      <h1>GreatPhotos</h1>
+      <p class="stand-first">A photo editor for the Mac.</p>
+    </div>
+  </header>
+
+  <section class="app">
+    <p>GreatPhotos is for people who love photography and don't do it for a living. Edit one picture with care, or give a whole trip a good start in one go. Your originals are never changed, and your pictures stay on your own Mac.</p>
+    <p class="links">
+      Coming to the Mac App Store &nbsp;·&nbsp;
+      <a href="https://www.youtube.com/playlist?list=PLdclc_cthNeY">Watch the videos</a> &nbsp;·&nbsp;
+      <a href="support.html">Support</a> &nbsp;·&nbsp;
+      <a href="privacy.html">Privacy policy</a>
+    </p>
+  </section>
+
+  <img class="shot" src="editor.jpg" alt="GreatPhotos: the original and the edited picture side by side, with the settings on the left">
+
+  <section>
+    <h2>What you can do with it</h2>
+    <ul>
+      <li><strong>Edit one picture with care.</strong> Light, color, detail, lens, perspective and crop, for RAW, JPEG and iPhone pictures.</li>
+      <li><strong>Change only one part.</strong> GreatPhotos finds the sky, the land, the water, the animals and the people for you. Correct an area with a click or a brush, or draw your own.</li>
+      <li><strong>Start a whole trip at once.</strong> Auto Edit straightens, sets the light and color, and tells you what it did and why. You can change everything.</li>
+      <li><strong>Find your best pictures.</strong> Stars, filters, a map, people, and search by what is in the picture.</li>
+      <li><strong>Repair.</strong> Remove what disturbs, heal small spots, and clone.</li>
+      <li><strong>Combine.</strong> Panoramas, focus and exposure sets, star trails, or a view without the people who walked through it.</li>
+      <li><strong>See what you do.</strong> The original beside the edit, a histogram, a vectorscope and a color wheel.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Three apps that work together</h2>
+    <p><a href="/greatphotos/">GreatPhotos</a> edits your pictures, <a href="/greatshows/">GreatShows</a>
+    tells the story, and <a href="/greatcards/">GreatCards</a> sends the cards. Edit a picture once, and use it
+    in all three. Each one also works on its own.</p>
+  </section>
+
+  <section>
+    <h2>What you need</h2>
+    <p>A Mac with macOS 27 or later. No account is needed. GreatPhotos is offered for free, to let everyone enjoy the
+    wonders of our Great Creator.</p>
+  </section>
+
+  <footer>
+    GreatPhotos is made by <a href="/">The Great Oak</a>. Questions: <a href="mailto:support.thegreatoak@gmail.com">support.thegreatoak@gmail.com</a>
+  </footer>
+
+</main>
+</body>
+</html>
